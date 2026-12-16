@@ -681,107 +681,25 @@ class AdGenerator:
         return content_variations
     
     def _parse_variations(self, content: str, expected_count: int) -> List[str]:
-        """
-        Parse the variations from the LLM response.
-        
-        Args:
-            content: The content from the LLM
-            expected_count: Expected number of variations
-            
-        Returns:
-            List of parsed variations
-        """
-        variations = []
-        
-        # Split by variation numbers and clean up
-        lines = content.split("\n")
-        current_variation = ""
-        current_number = 1
-        
-        for line in lines:
-            # Check if this line starts a new variation
-            starts_new = False
-            
-            # Check different numbering formats
-            if line.strip().startswith(f"{current_number}.") or \
-               line.strip().startswith(f"Variation {current_number}:") or \
-               line.strip().startswith(f"Variation {current_number}.") or \
-               line.strip() == f"Variation {current_number}" or \
-               line.strip() == f"{current_number}":
-                starts_new = True
-            
-            if starts_new:
-                # Save the previous variation if it exists
-                if current_variation and current_number > 1:
-                    variations.append(current_variation.strip())
-                
-                # Start a new variation
-                current_variation = line.split(":", 1)[1].strip() if ":" in line else ""
-                current_number += 1
-            else:
-                # Continue with the current variation
-                if current_variation or line.strip():  # Only append if we have content or the line isn't empty
-                    current_variation += "\n" + line if current_variation else line
-        
-        # Add the last variation
-        if current_variation:
-            variations.append(current_variation.strip())
-        
-        # If parsing didn't work well, try a more aggressive approach
-        if len(variations) < expected_count:
+        import re
+        pattern = re.compile(
+            r"(?im)^\s*(?:#{1,6}\s*|\*\*\s*)?(?:variation|option)\s*\d+\s*[:.\-\)]?\s*(?:\*\*)?\s*"
+        )
+        matches = list(pattern.finditer(content))
+        if len(matches) >= 2:
             variations = []
-            
-            # Force split by variation numbers
-            for i in range(1, expected_count + 1):
-                marker_options = [
-                    f"{i}.", 
-                    f"Variation {i}:", 
-                    f"Variation {i}.", 
-                    f"Variation {i}"
-                ]
-                
-                # Find where this variation starts
-                start_idx = -1
-                for marker in marker_options:
-                    for idx, line in enumerate(lines):
-                        if line.strip().startswith(marker):
-                            start_idx = idx
-                            break
-                    if start_idx != -1:
-                        break
-                
-                if start_idx == -1:
-                    continue
-                
-                # Find where the next variation starts
-                end_idx = len(lines)
-                if i < expected_count:
-                    for j in range(start_idx + 1, len(lines)):
-                        for next_marker in [f"{i+1}.", f"Variation {i+1}:", f"Variation {i+1}.", f"Variation {i+1}"]:
-                            if lines[j].strip().startswith(next_marker):
-                                end_idx = j
-                                break
-                        if end_idx != len(lines):
-                            break
-                
-                # Extract the variation content
-                var_content = "\n".join(lines[start_idx:end_idx])
-                
-                # Clean up the content
-                for marker in marker_options:
-                    if var_content.strip().startswith(marker):
-                        var_content = var_content.replace(marker, "", 1).strip()
-                        break
-                
-                variations.append(var_content.strip())
-        
-        # If we still don't have enough variations, just split the content evenly
-        if len(variations) < expected_count:
-            content_parts = content.split("\n\n")
-            variations = content_parts[:expected_count]
-        
-        # Ensure we have the expected number of variations
-        while len(variations) < expected_count:
-            variations.append("Content generation failed. Please try again.")
-        
-        return variations[:expected_count]
+            for i, m in enumerate(matches):
+                start = m.end()
+                end = matches[i + 1].start() if i + 1 < len(matches) else len(content)
+                text = content[start:end].strip(" \n-*")
+                if text:
+                    variations.append(text)
+            if len(variations) >= expected_count:
+                return variations[:expected_count]
+
+        parts = [p.strip() for p in re.split(r"\n\s*\n", content) if p.strip()]
+        if len(parts) > expected_count and parts[0].lower().startswith(("certainly", "sure", "here")):
+            parts = parts[1:]
+        while len(parts) < expected_count:
+            parts.append("Content generation failed. Please try again.")
+        return parts[:expected_count]

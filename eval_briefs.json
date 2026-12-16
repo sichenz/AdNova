@@ -1,0 +1,466 @@
+[
+  {
+    "eval_id": "b01",
+    "ad_type": "social_media_post",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "Fernway Reusable Coffee Cup",
+      "description": "A 12 oz double-wall insulated cup made from recycled stainless steel with a leak-proof lid, keeps drinks hot for 4 hours, and most partner cafes give a discount when you bring it.",
+      "target_audience": "Urban professionals aged 25-40 who buy coffee on the go and care about reducing single-use waste",
+      "campaign_goals": "Drive online sales and sign up customers for the Fernway refill rewards program",
+      "tone": "friendly",
+      "key_selling_points": [
+        "Keeps coffee hot for 4 hours",
+        "Made from recycled stainless steel",
+        "Discounts at 300+ partner cafes"
+      ],
+      "campaign_duration": "6 weeks",
+      "budget": "15000",
+      "platform": "Instagram",
+      "competitors": [
+        "KeepCup",
+        "Hydro Flask"
+      ],
+      "additional_notes": "Avoid guilt-based messaging about plastic waste."
+    },
+    "simulated_feedback": {
+      "feedback": "Nice visuals in the wording, but it reads like every other eco cup brand. Lead with the cafe discount, that's what actually gets people to switch. Cut the generic 'save the planet' lines.",
+      "score": 6
+    },
+    "client_persona": "Practical brand manager who cares about a concrete reason to buy, not generic sustainability slogans."
+  },
+  {
+    "eval_id": "b02",
+    "ad_type": "social_media_post",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "Lumen Budgeting App",
+      "description": "A mobile app that automatically categorizes spending, forecasts bills, and sends a weekly plain-language summary of where money went.",
+      "target_audience": "Recent college graduates aged 22-27 starting their first full-time jobs who feel anxious about money",
+      "campaign_goals": "Increase app downloads and free-trial signups",
+      "tone": "casual",
+      "key_selling_points": [
+        "Automatic spending categories",
+        "Bill forecasting before payday",
+        "Weekly plain-language money summary"
+      ],
+      "campaign_duration": "1 month",
+      "budget": "25000",
+      "platform": "TikTok and Instagram",
+      "competitors": [
+        "Mint",
+        "YNAB"
+      ],
+      "additional_notes": ""
+    },
+    "simulated_feedback": {
+      "feedback": "Too much finance jargon and it feels like a lecture. Make it lighter and more encouraging, and show what the weekly summary actually looks like.",
+      "score": 5
+    },
+    "client_persona": "Startup founder who wants a warm, encouraging tone and concrete product demos instead of lectures."
+  },
+  {
+    "eval_id": "b03",
+    "ad_type": "headline",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "NorthPeak Online Tax Filing",
+      "description": "Online tax filing service with live CPA review, flat pricing, and support for freelancers and side-income earners.",
+      "target_audience": "Freelancers and gig workers aged 25-45 filing taxes with multiple income sources",
+      "campaign_goals": "Increase completed filings during tax season",
+      "tone": "professional",
+      "key_selling_points": [
+        "Live CPA review included",
+        "Flat price, no upsells",
+        "Built for multiple income sources"
+      ],
+      "campaign_duration": "8 weeks",
+      "budget": "40000",
+      "platform": "Google Search ads",
+      "competitors": [
+        "TurboTax",
+        "H&R Block"
+      ],
+      "additional_notes": "Headlines must be under 60 characters."
+    },
+    "simulated_feedback": {
+      "feedback": "Headlines are too long for search ads and none of them mention the CPA review, which is our main differentiator. Keep them short.",
+      "score": 5
+    },
+    "client_persona": "Performance marketer who needs short search headlines and wants the key differentiator named explicitly."
+  },
+  {
+    "eval_id": "b04",
+    "ad_type": "email_subject",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "Havenly Sleep Mattress",
+      "description": "A medium-firm hybrid mattress with cooling gel foam and a 100-night home trial with free returns.",
+      "target_audience": "Adults aged 30-55 who sleep hot or wake up with back discomfort",
+      "campaign_goals": "Boost email click-through rate for the spring sale",
+      "tone": "luxurious",
+      "key_selling_points": [
+        "Cooling gel foam",
+        "100-night trial",
+        "Free returns"
+      ],
+      "campaign_duration": "3 weeks",
+      "budget": "10000",
+      "platform": "email",
+      "competitors": [
+        "Casper",
+        "Purple"
+      ],
+      "additional_notes": ""
+    },
+    "simulated_feedback": {
+      "feedback": "Subject lines feel pushy and salesy for a premium brand. Make them calmer and more elegant, and mention the 100-night trial.",
+      "score": 6
+    },
+    "client_persona": "Premium brand owner who dislikes pushy sales language and wants the trial offer highlighted."
+  },
+  {
+    "eval_id": "b05",
+    "ad_type": "social_media_post",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "PawPantry Fresh Dog Food",
+      "description": "Fresh, vet-formulated dog food delivered frozen in pre-portioned packs tailored to each dog's age, weight, and activity level.",
+      "target_audience": "Dog owners aged 28-50 who treat their pets like family and read ingredient labels",
+      "campaign_goals": "Grow first-box subscriptions",
+      "tone": "friendly",
+      "key_selling_points": [
+        "Vet-formulated recipes",
+        "Portions tailored to your dog",
+        "Delivered frozen to your door"
+      ],
+      "campaign_duration": "1 month",
+      "budget": "30000",
+      "platform": "Facebook",
+      "competitors": [
+        "The Farmer's Dog",
+        "Ollie"
+      ],
+      "additional_notes": "Do not make health claims that imply curing disease."
+    },
+    "simulated_feedback": {
+      "feedback": "Good start, but it talks about us, not the dog. Make it more about the owner's bond with their dog, and include a clear call-to-action to try the first box.",
+      "score": 6
+    },
+    "client_persona": "Founder who wants emotional, owner-and-dog storytelling and a clear CTA."
+  },
+  {
+    "eval_id": "b06",
+    "ad_type": "banner_copy",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "SkillForge Data Analytics Bootcamp",
+      "description": "A 12-week part-time online bootcamp teaching SQL, Python, and dashboarding, with weekend live sessions and career coaching.",
+      "target_audience": "Working adults aged 24-40 in non-technical jobs who want to move into data analyst roles",
+      "campaign_goals": "Increase applications for the next cohort",
+      "tone": "inspirational",
+      "key_selling_points": [
+        "Part-time, evenings and weekends",
+        "Hands-on portfolio projects",
+        "Career coaching included"
+      ],
+      "campaign_duration": "5 weeks",
+      "budget": "20000",
+      "platform": "display banners",
+      "competitors": [
+        "General Assembly",
+        "Coursera"
+      ],
+      "additional_notes": "Banner copy should be very short."
+    },
+    "simulated_feedback": {
+      "feedback": "Too wordy for a banner. I need a short punchy line and a short button text. Also mention it's part-time, that's the hook for working adults.",
+      "score": 4
+    },
+    "client_persona": "Marketing lead who needs very short banner copy and the part-time angle up front."
+  },
+  {
+    "eval_id": "b07",
+    "ad_type": "social_media_post",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "Trailhead Kids Outdoor Club",
+      "description": "Weekend outdoor programs for kids ages 6-12 including hiking, nature crafts, and beginner camping, led by certified guides.",
+      "target_audience": "Parents of children aged 6-12 in suburban areas who want screen-free weekend activities",
+      "campaign_goals": "Fill summer session spots",
+      "tone": "friendly",
+      "key_selling_points": [
+        "Certified guides",
+        "Small groups of 8 kids",
+        "Screen-free outdoor fun"
+      ],
+      "campaign_duration": "6 weeks",
+      "budget": "8000",
+      "platform": "Facebook",
+      "competitors": [
+        "Local parks department camps"
+      ],
+      "additional_notes": ""
+    },
+    "simulated_feedback": {
+      "feedback": "Parents care about safety first. Please mention the certified guides and small groups, and speak to parents directly rather than to kids.",
+      "score": 6
+    },
+    "client_persona": "Program director focused on safety credentials and speaking directly to parents."
+  },
+  {
+    "eval_id": "b08",
+    "ad_type": "social_media_post",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "VoltRide Electric Scooter",
+      "description": "A foldable electric scooter with a 25-mile range, 18 mph top speed, and a built-in turn-signal system.",
+      "target_audience": "City commuters aged 20-35 who want a faster, cheaper alternative to rideshare",
+      "campaign_goals": "Drive pre-orders for the new model",
+      "tone": "urgent",
+      "key_selling_points": [
+        "25-mile range",
+        "Folds in 3 seconds",
+        "Built-in turn signals"
+      ],
+      "campaign_duration": "2 weeks",
+      "budget": "35000",
+      "platform": "Instagram",
+      "competitors": [
+        "Segway",
+        "Unagi"
+      ],
+      "additional_notes": "Pre-order discount ends soon."
+    },
+    "simulated_feedback": {
+      "feedback": "The urgency feels forced and a bit spammy. Keep the excitement but make it credible, and focus on commute time saved.",
+      "score": 5
+    },
+    "client_persona": "Brand lead who wants credible urgency without spammy hype, focused on commute benefits."
+  },
+  {
+    "eval_id": "b09",
+    "ad_type": "social_media_post",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "Bloom & Root Meal Kit",
+      "description": "Plant-based meal kits with seasonal vegetables from regional farms, 30-minute recipes, and compostable packaging.",
+      "target_audience": "Health-conscious adults aged 25-40 who want to eat more plants but are short on time",
+      "campaign_goals": "Increase first-time orders",
+      "tone": "casual",
+      "key_selling_points": [
+        "Seasonal produce from regional farms",
+        "30-minute recipes",
+        "Compostable packaging"
+      ],
+      "campaign_duration": "1 month",
+      "budget": "18000",
+      "platform": "Instagram",
+      "competitors": [
+        "HelloFresh",
+        "Purple Carrot"
+      ],
+      "additional_notes": ""
+    },
+    "simulated_feedback": {
+      "feedback": "It sounds preachy about being vegan. Many of our customers aren't vegan, they just want easy healthy dinners. Emphasize how quick and tasty it is.",
+      "score": 5
+    },
+    "client_persona": "Growth marketer who wants inclusive, convenience-focused messaging rather than preachy vegan messaging."
+  },
+  {
+    "eval_id": "b10",
+    "ad_type": "headline",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "ClearLedger Small Business Accounting",
+      "description": "Cloud accounting software for small businesses with automatic bank reconciliation, invoicing, and quarterly tax estimates.",
+      "target_audience": "Owners of small businesses with 1-20 employees who currently manage books in spreadsheets",
+      "campaign_goals": "Generate free-trial signups",
+      "tone": "professional",
+      "key_selling_points": [
+        "Automatic bank reconciliation",
+        "Built-in invoicing",
+        "Quarterly tax estimates"
+      ],
+      "campaign_duration": "2 months",
+      "budget": "50000",
+      "platform": "LinkedIn ads",
+      "competitors": [
+        "QuickBooks",
+        "Xero"
+      ],
+      "additional_notes": ""
+    },
+    "simulated_feedback": {
+      "feedback": "These headlines are generic. Speak to the pain of spreadsheet bookkeeping and the time it wastes, and keep a professional tone for LinkedIn.",
+      "score": 5
+    },
+    "client_persona": "B2B marketer who wants pain-point-driven, professional headlines."
+  },
+  {
+    "eval_id": "b11",
+    "ad_type": "email_subject",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "Atlas Language Learning",
+      "description": "A language app that uses short daily conversation practice with AI tutors and live group sessions with native speakers.",
+      "target_audience": "Busy adults aged 25-45 planning international travel or relocating abroad",
+      "campaign_goals": "Re-engage lapsed users who stopped practicing",
+      "tone": "friendly",
+      "key_selling_points": [
+        "10-minute daily practice",
+        "AI conversation tutor",
+        "Live sessions with native speakers"
+      ],
+      "campaign_duration": "3 weeks",
+      "budget": "6000",
+      "platform": "email",
+      "competitors": [
+        "Duolingo",
+        "Babbel"
+      ],
+      "additional_notes": "Re-engagement campaign."
+    },
+    "simulated_feedback": {
+      "feedback": "Subject lines make people feel guilty for quitting. Be welcoming instead, remind them it's only 10 minutes a day.",
+      "score": 6
+    },
+    "client_persona": "CRM manager who wants welcoming re-engagement without guilt."
+  },
+  {
+    "eval_id": "b12",
+    "ad_type": "social_media_post",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "SunnySide Solar Home Consultation",
+      "description": "Free in-home solar consultations that estimate savings, explain incentives, and design a custom panel layout.",
+      "target_audience": "Homeowners aged 35-65 concerned about rising electricity bills",
+      "campaign_goals": "Book more consultation appointments",
+      "tone": "educational",
+      "key_selling_points": [
+        "Free consultation",
+        "Personalized savings estimate",
+        "Guidance on local incentives"
+      ],
+      "campaign_duration": "2 months",
+      "budget": "22000",
+      "platform": "Facebook",
+      "competitors": [
+        "SunPower",
+        "Tesla Solar"
+      ],
+      "additional_notes": "Avoid promising specific savings amounts."
+    },
+    "simulated_feedback": {
+      "feedback": "Sounds like a sales pitch. Homeowners are skeptical of solar salespeople. Make it more educational and low-pressure, and don't imply guaranteed savings.",
+      "score": 5
+    },
+    "client_persona": "Company owner who wants low-pressure, educational messaging and no implied guarantees."
+  },
+  {
+    "eval_id": "b13",
+    "ad_type": "social_media_post",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "Mira & Co. Gold-Plated Jewelry",
+      "description": "Small-batch gold-plated stainless steel earrings and necklaces that are water-resistant and tarnish-resistant, designed for everyday wear.",
+      "target_audience": "Women aged 18-34 who like trendy, affordable jewelry and shop on social media",
+      "campaign_goals": "Increase online store sales and social engagement",
+      "tone": "humorous",
+      "key_selling_points": [
+        "Water-resistant and tarnish-resistant",
+        "Small-batch designs",
+        "Affordable everyday pieces"
+      ],
+      "campaign_duration": "1 month",
+      "budget": "5000",
+      "platform": "Instagram and TikTok",
+      "competitors": [
+        "Mejuri",
+        "Ana Luisa"
+      ],
+      "additional_notes": ""
+    },
+    "simulated_feedback": {
+      "feedback": "The humor fell flat and felt forced. Make it playful but natural, and show that the pieces can handle showers and workouts.",
+      "score": 6
+    },
+    "client_persona": "Small business owner who wants natural playfulness and durability proof points."
+  },
+  {
+    "eval_id": "b14",
+    "ad_type": "social_media_post",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "Harbor Community Credit Union Auto Loans",
+      "description": "Auto loans with competitive rates, pre-approval in minutes, and no application fees for members.",
+      "target_audience": "Adults aged 25-45 shopping for a first or second car who want predictable monthly payments",
+      "campaign_goals": "Increase auto loan applications",
+      "tone": "professional",
+      "key_selling_points": [
+        "Pre-approval in minutes",
+        "No application fees",
+        "Competitive member rates"
+      ],
+      "campaign_duration": "6 weeks",
+      "budget": "28000",
+      "platform": "social media",
+      "competitors": [
+        "Big bank auto loans",
+        "Dealer financing"
+      ],
+      "additional_notes": "Must include required lending disclosures placeholder: 'Terms apply. Membership eligibility required.'"
+    },
+    "simulated_feedback": {
+      "feedback": "You forgot the required disclosure line, and the copy implies everyone is approved. Please add 'Terms apply. Membership eligibility required.' and avoid approval promises.",
+      "score": 4
+    },
+    "client_persona": "Compliance-minded credit union marketer who requires disclosures and no approval promises."
+  },
+  {
+    "eval_id": "b15",
+    "ad_type": "social_media_post",
+    "brief": {
+      "brief_id": null,
+      "created_at": null,
+      "product_name": "GlowLab Vitamin C Serum",
+      "description": "A lightweight vitamin C serum with hyaluronic acid that brightens dull skin and is fragrance-free and suitable for sensitive skin.",
+      "target_audience": "Adults aged 22-38 interested in simple skincare routines and sensitive skin care",
+      "campaign_goals": "Launch the new serum and drive first purchases",
+      "tone": "luxurious",
+      "key_selling_points": [
+        "Fragrance-free",
+        "Suitable for sensitive skin",
+        "Vitamin C plus hyaluronic acid"
+      ],
+      "campaign_duration": "4 weeks",
+      "budget": "32000",
+      "platform": "Instagram",
+      "competitors": [
+        "The Ordinary",
+        "CeraVe"
+      ],
+      "additional_notes": "Avoid medical claims."
+    },
+    "simulated_feedback": {
+      "feedback": "Too many exaggerated claims like 'flawless' and 'miracle'. Keep it premium but honest, and highlight that it's fragrance-free for sensitive skin.",
+      "score": 5
+    },
+    "client_persona": "Skincare brand manager who wants honest premium claims and the sensitive-skin angle."
+  }
+]

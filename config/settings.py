@@ -11,7 +11,7 @@ load_dotenv()
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
 # Model configurations
-DEFAULT_MODEL = "gpt-4"
+DEFAULT_MODEL = "gpt-4o"
 FALLBACK_MODEL = "gpt-3.5-turbo"
 
 # Model parameters
